@@ -104,5 +104,3 @@ A premium, conversion-focused company profile website and Full-Stack CMS for Nal
 
 ## License
 © 2026 Naloka Kreatif. All rights reserved.
-=======
->>>>>>> 6697feb58f83503f92080a9df5cbfbbce7ab2a6c
