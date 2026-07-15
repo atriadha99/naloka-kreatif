@@ -1,5 +1,6 @@
 # Naloka Kreatif — Sales Optimization Agency
 
+<<<<<<< HEAD
 A premium, conversion-focused company profile website and Full-Stack CMS for Naloka Kreatif, an agency based in Bandung. The application is designed with a modern, high-end aesthetic inspired by Apple, Linear, and Framer, providing seamless user experiences and a powerful backend for managing content.
 
 ## Tech Stack
@@ -103,3 +104,5 @@ A premium, conversion-focused company profile website and Full-Stack CMS for Nal
 
 ## License
 © 2026 Naloka Kreatif. All rights reserved.
+=======
+>>>>>>> 6697feb58f83503f92080a9df5cbfbbce7ab2a6c
