@@ -96,7 +96,6 @@ function ServiceCard({ item }: { item: any }) {
       }}>
         <Icon size={20} color={color} />
       </div>
-      </div>
 
       <div style={{
         display: "flex", alignItems: "center", gap: 6,
