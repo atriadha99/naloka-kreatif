@@ -100,7 +100,7 @@ export default function TestimonialsSection() {
 
         {/* Dot indicators */}
         <div style={{ display: "flex", justifyContent: "center", gap: 8, marginTop: 40 }}>
-          {testimonials.map((_, i) => (
+          {testimonials.map((_: any, i: number) => (
             <button key={i} onClick={() => setActive(i)} aria-label={`Go to slide ${i + 1}`} style={{
               width: active === i ? 24 : 8, height: 8, borderRadius: 4,
               background: active === i ? G : "rgba(255,255,255,0.15)",

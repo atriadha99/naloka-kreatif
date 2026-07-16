@@ -65,7 +65,7 @@ export default function PortfolioSection() {
         {/* Grid */}
         <div className="portfolio-grid" style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 24 }}>
           <AnimatePresence mode="popLayout">
-            {filtered.map((item, i) => (
+            {filtered.map((item: any, i: number) => (
               <motion.div
                 key={item.title}
                 layout
